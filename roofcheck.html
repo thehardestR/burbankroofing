@@ -570,6 +570,11 @@
     <script>
         // API Configuration
         const API_URL = 'https://roofcheck-ai.robplatz.workers.dev';
+
+        // GA4 event helper — no-op until a Measurement ID is set in js/main.js.
+        function track(name, params) {
+            if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
+        }
         
         // Photo upload functionality
         const uploadArea = document.getElementById('uploadArea');
@@ -656,6 +661,13 @@
                 missing[0].field.focus();
                 return;
             }
+
+            track('roofcheck_submit', {
+                roof_age: this.roof_age.value,
+                roof_type: this.roof_type.value,
+                has_leak: this.has_leak.value,
+                photos: uploadedFiles.length
+            });
             
             // Show loading state with progress
             const submitBtn = this.querySelector('button[type="submit"]');
@@ -705,17 +717,20 @@
                     const result = await response.json();
                     clearInterval(messageInterval);
                     showResults(result.score, result.findings, result.recommendation, result.aiAnalyzed);
+                    track('roofcheck_success', { ai_analyzed: result.aiAnalyzed ? 'yes' : 'no' });
                 } else {
-                    // API error - fall back to local scoring
-                    console.warn('API error, using local scoring');
+                    // AI unavailable (down, over budget, or rate-limited) — be honest, never show a fake score.
+                    console.warn('RoofCheck API error:', response.status);
                     clearInterval(messageInterval);
-                    fallbackLocalScoring(formData);
+                    showUnavailable(response.status);
+                    track('roofcheck_unavailable', { reason: 'api_error', status: response.status });
                 }
             } catch (error) {
-                // Network error - fall back to local scoring
-                console.warn('Network error, using local scoring:', error);
+                // Couldn't reach the AI — be honest, never show a fake score.
+                console.warn('RoofCheck network error:', error);
                 clearInterval(messageInterval);
-                fallbackLocalScoring(formData);
+                showUnavailable(0);
+                track('roofcheck_unavailable', { reason: 'network_error' });
             }
 
             // Reset button
@@ -724,71 +739,30 @@
             submitBtn.disabled = false;
         });
 
-        // Fallback local scoring if API is unavailable
-        function fallbackLocalScoring(formData) {
-            let score = 10;
-            let findings = [];
-            const roof_age = formData.get('roof_age');
-            const has_leak = formData.get('has_leak');
-            const issues = formData.getAll('issues');
+        // Shown when the AI can't score the photos (service down, over budget, or rate-limited): honest message, never a fake score.
+        function showUnavailable(status) {
+            const rateLimited = status === 429;
+            const heading = rateLimited
+                ? '⏳ Too many checks right now'
+                : '⚠️ Instant analysis temporarily unavailable';
+            const body = rateLimited
+                ? "We're getting a lot of roof checks at the moment — please wait a little while and try again."
+                : "We couldn't analyze your photos automatically right now — but your roof still deserves a look.";
 
-            // Age factor
-            if (roof_age === '20+') {
-                score -= 4;
-                findings.push('Roof is over 20 years old - approaching or past typical lifespan');
-            } else if (roof_age === '15-20') {
-                score -= 2;
-                findings.push('Roof is 15-20 years old - entering critical age range');
-            } else if (roof_age === '10-15') {
-                score -= 1;
-                findings.push('Roof is 10-15 years old - mid-life, regular inspection recommended');
-            }
+            const messageHTML =
+                '<strong>' + heading + '</strong><br><br>' + body +
+                '<br><br>For a fast, free assessment, schedule an inspection below or call us at ' +
+                '<a href="tel:8182529422">818.252.9422</a> and we\'ll review your roof personally.';
 
-            // Leak factor
-            if (has_leak === 'yes') {
-                score -= 3;
-                findings.push('Active leak detected - immediate attention needed');
-            } else if (has_leak === 'not_sure') {
-                score -= 1;
-                findings.push('Potential water intrusion - inspection recommended');
-            }
-
-            // Issues factor
-            if (issues.includes('missing_shingles')) {
-                score -= 1;
-                findings.push('Missing shingles reported');
-            }
-            if (issues.includes('curling_shingles')) {
-                score -= 1;
-                findings.push('Curling shingles indicate weathering');
-            }
-            if (issues.includes('granule_loss')) {
-                score -= 1;
-                findings.push('Granule loss reduces protection');
-            }
-            if (issues.includes('sagging')) {
-                score -= 2;
-                findings.push('Sagging may indicate structural issues');
-            }
-            if (issues.includes('moss_algae')) {
-                score -= 0.5;
-                findings.push('Moss/algae growth present');
-            }
-
-            score = Math.max(1, Math.min(10, Math.round(score)));
-
-            const recommendation = {
-                urgency: score <= 4 ? 'urgent' : score <= 6 ? 'recommended' : score <= 8 ? 'routine' : 'maintenance',
-                message: score <= 4 ? 'Your roof shows signs of significant wear or damage.' : 
-                         score <= 6 ? 'Your roof shows moderate signs of wear.' :
-                         score <= 8 ? 'Your roof appears to be in decent condition.' :
-                         'Your roof appears to be in excellent condition.',
-                action: score <= 6 ? 'We recommend scheduling a free professional inspection.' : 
-                        'Continue with regular maintenance and annual inspections.',
-                findings: findings
-            };
-
-            showResults(score, findings, recommendation, false);
+            document.querySelector('.form-container').classList.add('hidden');
+            const rc = document.getElementById('resultsContainer');
+            rc.classList.add('active');
+            // No score in this state — hide the number + label so nothing looks like a real result.
+            document.getElementById('resultScore').style.display = 'none';
+            const label = document.querySelector('.result-label');
+            if (label) label.style.display = 'none';
+            document.getElementById('resultMessage').innerHTML = messageHTML;
+            rc.scrollIntoView({ behavior: 'smooth' });
         }
 
         // Display results
@@ -816,7 +790,12 @@
             // Show results
             document.querySelector('.form-container').classList.add('hidden');
             document.getElementById('resultsContainer').classList.add('active');
-            document.getElementById('resultScore').textContent = score + '/10';
+            // A prior "unavailable" result may have hidden these — ensure they're visible.
+            const scoreEl = document.getElementById('resultScore');
+            scoreEl.style.display = '';
+            const labelEl = document.querySelector('.result-label');
+            if (labelEl) labelEl.style.display = '';
+            scoreEl.textContent = score + '/10';
             document.getElementById('resultMessage').innerHTML = recommendationHTML;
 
             // Scroll to results

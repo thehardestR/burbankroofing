@@ -1,3 +1,19 @@
+// --- Google Analytics 4 (site-wide, loaded via this shared script) ---
+// Paste your Measurement ID below (Google Analytics > Admin > Data Streams).
+// Until a real "G-..." ID is set, analytics stays off.
+(function () {
+    var GA_MEASUREMENT_ID = "G-XXXXXXXXXX"; // <-- replace with your real GA4 ID
+    if (GA_MEASUREMENT_ID.indexOf("G-") !== 0 || GA_MEASUREMENT_ID === "G-XXXXXXXXXX") return;
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_MEASUREMENT_ID;
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag("js", new Date());
+    gtag("config", GA_MEASUREMENT_ID);
+})();
+
 // Mobile Navigation Toggle
 document.addEventListener('DOMContentLoaded', function() {
     const navToggle = document.querySelector('.nav-toggle');
