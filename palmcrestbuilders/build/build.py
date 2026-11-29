@@ -76,6 +76,8 @@ def footer(prefix=""):
                     <li><a href="{prefix}services/room-additions.html">Room Additions</a></li>
                     <li><a href="{prefix}services/adus.html">ADUs</a></li>
                     <li><a href="{prefix}services/new-home-construction.html">New Home Construction</a></li>
+                    <li><a href="{prefix}services/commercial-silicone-roof-coating.html">Commercial Silicone Roof Coating</a></li>
+                    <li><a href="{prefix}services/commercial-tenant-improvements.html">Commercial Tenant Improvements</a></li>
                 </ul></div>
                 <div class="footer-links"><h4>Company</h4><ul>
                     <li><a href="{prefix}about.html">About</a></li>
@@ -132,6 +134,7 @@ def area_service_grid(prefix, city):
                 <a href="{prefix}services/new-home-construction.html" class="service-card"><div class="service-icon">🏗️</div><h3>New Home Construction</h3><p>Ground-up custom homes in {city}.</p></a>
                 <a href="{prefix}services/garage-conversions.html" class="service-card"><div class="service-icon">🚪</div><h3>Garage Conversions</h3><p>Turn a garage into living space.</p></a>
                 <a href="{prefix}services/foundation-structural.html" class="service-card"><div class="service-icon">🧱</div><h3>Foundation &amp; Structural</h3><p>Foundations, framing &amp; retrofits.</p></a>
+                <a href="{prefix}services/commercial-silicone-roof-coating.html" class="service-card"><div class="service-icon">☂️</div><h3>Commercial Silicone Roof Coating</h3><p>Large flat commercial roof restoration in {city} and Los Angeles County.</p></a>
             </div>"""
 
 
