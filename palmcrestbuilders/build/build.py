@@ -58,6 +58,8 @@ def header(prefix=""):
                 <li><a href="{prefix}gallery.html">Gallery</a></li>
                 <li><a href="{prefix}reviews.html">Reviews</a></li>
                 <li><a href="{prefix}faqs.html">FAQs</a></li>
+                <li><a href="{prefix}hauling.html">Hauling</a></li>
+                <li><a href="{prefix}roofcheck.html">RoofCheck AI</a></li>
                 <li><a href="{prefix}contact.html" class="btn btn-primary">Get Quote</a></li>
             </ul>
         </div></nav>
@@ -76,6 +78,7 @@ def footer(prefix=""):
                     <li><a href="{prefix}services/room-additions.html">Room Additions</a></li>
                     <li><a href="{prefix}services/adus.html">ADUs</a></li>
                     <li><a href="{prefix}services/new-home-construction.html">New Home Construction</a></li>
+                    <li><a href="{prefix}services/spf-foam-silicone-roof-system.html">SPF Foam Insulation &amp; Silicone Coating</a></li>
                     <li><a href="{prefix}services/commercial-silicone-roof-coating.html">Commercial Silicone Roof Coating</a></li>
                     <li><a href="{prefix}services/commercial-tenant-improvements.html">Commercial Tenant Improvements</a></li>
                 </ul></div>
@@ -85,6 +88,8 @@ def footer(prefix=""):
                     <li><a href="{prefix}gallery.html">Gallery</a></li>
                     <li><a href="{prefix}reviews.html">Reviews</a></li>
                     <li><a href="{prefix}faqs.html">FAQs</a></li>
+                    <li><a href="{prefix}hauling.html">Hauling Estimator</a></li>
+                    <li><a href="{prefix}roofcheck.html">RoofCheck AI</a></li>
                     <li><a href="{prefix}contact.html">Contact</a></li>
                 </ul></div>
                 <div class="footer-contact"><h4>Contact</h4>
@@ -134,6 +139,7 @@ def area_service_grid(prefix, city):
                 <a href="{prefix}services/new-home-construction.html" class="service-card"><div class="service-icon">🏗️</div><h3>New Home Construction</h3><p>Ground-up custom homes in {city}.</p></a>
                 <a href="{prefix}services/garage-conversions.html" class="service-card"><div class="service-icon">🚪</div><h3>Garage Conversions</h3><p>Turn a garage into living space.</p></a>
                 <a href="{prefix}services/foundation-structural.html" class="service-card"><div class="service-icon">🧱</div><h3>Foundation &amp; Structural</h3><p>Foundations, framing &amp; retrofits.</p></a>
+                <a href="{prefix}services/spf-foam-silicone-roof-system.html" class="service-card"><div class="service-icon">🌴</div><h3>SPF Foam Insulation &amp; Silicone Coating</h3><p>Seamless insulated flat roofs in {city} and Los Angeles County.</p></a>
                 <a href="{prefix}services/commercial-silicone-roof-coating.html" class="service-card"><div class="service-icon">☂️</div><h3>Commercial Silicone Roof Coating</h3><p>Large flat commercial roof restoration in {city} and Los Angeles County.</p></a>
             </div>"""
 
@@ -455,7 +461,7 @@ def build_sitemap(service_slugs, area_slugs):
     base = f"{SITE['domain']}/"
     urls = [
         "", "about.html", "contact.html", "faqs.html", "reviews.html",
-        "gallery.html", "free-consultation.html", "areas/",
+        "gallery.html", "free-consultation.html", "hauling.html", "roofcheck.html", "areas/",
     ]
     urls += [f"services/{s}.html" for s in service_slugs]
     urls += [f"areas/{s}/" for s in area_slugs]
