@@ -116,8 +116,8 @@
           "sub": "multi-load pricing",
           "bullets": [
             "Bigger job? Each additional load is discounted",
-            "Call or text for your multi-load price",
-            "Send photos and we'll quote the whole job"
+            "Call to set up your multi-load discount",
+            "We'll quote the whole job on a quick call"
           ]
         }
       ],
@@ -207,8 +207,8 @@
       },
       "faqTitle": "Junk Hauling FAQs: Pricing, Cleanouts and Construction Site Pickup",
       "faqs": [
-        ["How much does junk hauling cost in Burbank?", "A full load is a flat {price}, with disposal included. If you'd rather we do the loading, it's {loadHelp} more ({total} total). Additional loads are discounted, so call or text with your address and photos and we'll price the whole job up front."],
-        ["Do you discount additional loads?", "Yes. If your job takes more than one trailer, every additional load is discounted. Tell us about the whole job when you call or text and we'll give you the multi-load price before we start."],
+        ["How much does junk hauling cost in Burbank?", "A full load is a flat {price}, with disposal included. If you'd rather we do the loading, it's {loadHelp} more ({total} total). Additional loads are discounted. Call {phone} and we'll set up the multi-load discount and price the whole job up front."],
+        ["Do you discount additional loads?", "Yes. If your job takes more than one trailer, every additional load is discounted. Multi-load discounts are set up on a quick call, so call {phone}, tell us about the whole job and we'll confirm the price before we start."],
         ["What is a junk cleanout?", "A junk cleanout clears out an entire space, such as a garage, attic, storage room, rental unit or estate, instead of picking up a few items. We haul what you point to by the full trailer load, and for {loadHelp} more we do the loading."],
         ["What is construction site trash pickup?", "It's hauling away the debris and trash that build up on a job site: demolition waste, drywall and lumber scrap, packaging, old fixtures and general jobsite trash. Contractors, remodelers and property owners call us to clear the site so work can keep moving. The price is the same flat rate per full load."],
         ["What counts as a full load?", "Our trailer is {trailer}, which is more than five pickup-truck loads. A full load fills it to the top of the sides. Not sure whether your pile is a full load? Text a photo and we'll tell you."],
@@ -265,8 +265,8 @@
           "sub": "multi-load pricing",
           "bullets": [
             "Most sites need more than one trailer: each additional load is discounted",
-            "Call or text for the multi-load price",
-            "Send the address and photos and we'll price the whole site"
+            "Call to set up your multi-load discount",
+            "We'll price the whole site on a quick call"
           ]
         }
       ],
@@ -358,8 +358,8 @@
       },
       "faqTitle": "Construction Site Trash Pickup and Junk Hauling FAQs",
       "faqs": [
-        ["How much does construction site trash pickup cost?", "A full load is a flat {price}, with hauling and disposal included. If you want us to do the loading, it's {loadHelp} more ({total} total). Additional loads are discounted. Send the job address and photos and we'll price the whole site up front."],
-        ["Do you discount additional loads on a job site?", "Yes. Most sites need more than one trailer, so each additional load is discounted. Tell us the scope when you call or text and we'll quote the multi-load price before we start."],
+        ["How much does construction site trash pickup cost?", "A full load is a flat {price}, with hauling and disposal included. If you want us to do the loading, it's {loadHelp} more ({total} total). Additional loads are discounted. Call {phone} and we'll set up the multi-load discount and price the whole site up front."],
+        ["Do you discount additional loads on a job site?", "Yes. Most sites need more than one trailer, so each additional load is discounted. Multi-load discounts are set up on a quick call. Call {phone}, tell us the scope and we'll quote the multi-load price before we start."],
         ["What does construction site trash pickup include?", "We pick up and haul away demolition and remodel debris, drywall and lumber scrap, flooring and tile tear-out, packaging, pallets and general jobsite trash. We take it to the dump and handle disposal as part of the flat price."],
         ["What is a junk cleanout?", "A junk cleanout empties an entire space in one visit: a garage, attic, rental unit, estate, or a house being cleared before a remodel. We haul everything you point to, one full load at a time."],
         ["What counts as a full load?", "Our trailer is {trailer}, which is more than five pickup-truck loads. A full load fills it to the top of the sides. If you're not sure how many loads your site will take, text a photo and we'll tell you."],
@@ -416,8 +416,8 @@
           "sub": "multi-load pricing",
           "bullets": [
             "Big roof or big cleanout? Each additional load is discounted",
-            "Call or text for your multi-load price",
-            "Send photos and we'll price the whole job"
+            "Call to set up your multi-load discount",
+            "We'll price the whole job on a quick call"
           ]
         }
       ],
@@ -509,10 +509,10 @@
       },
       "faqTitle": "Junk Hauling and Debris Pickup FAQs",
       "faqs": [
-        ["How much does junk hauling cost in Los Angeles County?", "A full load is a flat {price}, with hauling and disposal included. If you'd rather we load it, add {loadHelp} ({total} total). Additional loads are discounted, so call or text for your multi-load price."],
+        ["How much does junk hauling cost in Los Angeles County?", "A full load is a flat {price}, with hauling and disposal included. If you'd rather we load it, add {loadHelp} ({total} total). Additional loads are discounted. Call {phone} and we'll set up your multi-load discount."],
         ["Do you haul roof tear-off debris and old shingles?", "Yes. Tear-off is a common load: asphalt shingles, felt underlayment, plywood and flashing. Roofing debris is heavy, so weight usually decides how much fits in a load. Tell us the roof size and number of layers and we'll plan the loads. Tile is heavier still, so call first."],
         ["What is construction site trash pickup?", "It's hauling away the debris and trash a job site builds up: tear-off and demolition waste, scrap lumber and drywall, packaging and general jobsite trash. Roofers, contractors and property owners call us to clear the site. The price is the same flat rate per full load."],
-        ["Do you discount additional loads?", "Yes. If your job takes more than one trailer, each additional load is discounted. Give us the full scope when you call or text and we'll quote the multi-load price before we start."],
+        ["Do you discount additional loads?", "Yes. If your job takes more than one trailer, each additional load is discounted. Multi-load discounts are set up on a quick call. Call {phone}, give us the full scope and we'll quote the multi-load price before we start."],
         ["What is a junk cleanout?", "A junk cleanout clears an entire space, such as a garage, attic, storage room, rental or estate. We haul everything you point to by the full trailer load, and for {loadHelp} more we do the loading."],
         ["What counts as a full load?", "Our trailer is {trailer}, which is more than five pickup-truck loads. A full load fills it to the top of the sides. If you're not sure how many loads you have, text a photo and we'll tell you."],
         ["Does the price include dump fees?", "Yes. The flat {price} covers hauling and disposal for a full load. Heavy material such as roofing, concrete, soil, brick or tile can reach the trailer's weight limit before it's full, so tell us what you're hauling and we'll confirm the price before we arrive."],
