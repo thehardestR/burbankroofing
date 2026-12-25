@@ -1,4 +1,28 @@
 // Palm Crest Builders — main.js
+// --- Google Analytics 4 (off until a real "G-..." Measurement ID is pasted below) ---
+(function () {
+    var GA_MEASUREMENT_ID = "G-XXXXXXXXXX"; // <-- replace with your real GA4 ID
+    if (GA_MEASUREMENT_ID.indexOf("G-") !== 0 || GA_MEASUREMENT_ID === "G-XXXXXXXXXX") return;
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_MEASUREMENT_ID;
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag("js", new Date());
+    gtag("config", GA_MEASUREMENT_ID);
+})();
+
+// Count call and text taps once GA4 is on (events: call_click, text_click)
+document.addEventListener('click', function (e) {
+    var link = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="sms:"]');
+    if (!link || typeof window.gtag !== 'function') return;
+    gtag('event', link.getAttribute('href').indexOf('sms:') === 0 ? 'text_click' : 'call_click', {
+        page_path: location.pathname,
+        link_text: (link.textContent || '').trim().slice(0, 60)
+    });
+});
+
 document.addEventListener('DOMContentLoaded', function() {
     // Mobile nav toggle
     const navToggle = document.querySelector('.nav-toggle');

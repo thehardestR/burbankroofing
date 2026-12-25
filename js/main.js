@@ -14,6 +14,16 @@
     gtag("config", GA_MEASUREMENT_ID);
 })();
 
+// Count call and text taps once GA4 is on (events: call_click, text_click)
+document.addEventListener('click', function (e) {
+    var link = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="sms:"]');
+    if (!link || typeof window.gtag !== 'function') return;
+    gtag('event', link.getAttribute('href').indexOf('sms:') === 0 ? 'text_click' : 'call_click', {
+        page_path: location.pathname,
+        link_text: (link.textContent || '').trim().slice(0, 60)
+    });
+});
+
 // Mobile Navigation Toggle
 document.addEventListener('DOMContentLoaded', function() {
     const navToggle = document.querySelector('.nav-toggle');

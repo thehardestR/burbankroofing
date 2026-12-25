@@ -19,5 +19,7 @@
   },
   "formspreeId": "xeezrwvn",
   "gscVerification": "",
+  "haulingIntro": "We haul junk, run cleanouts and pick up construction site trash across Torrance, from Old Torrance and North and West Torrance to Southwood, Hollywood Riviera and Del Amo: garage cleanouts, remodel debris, estate cleanouts and yard waste.",
+  "haulingAreas": ["Redondo Beach", "Hawthorne", "Lawndale", "Gardena", "Carson", "El Segundo", "Hermosa Beach"],
   "showHauling": false
 }

@@ -121,4 +121,12 @@
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
+    <!-- JUNK-HAULING:START -->
+    <url>
+        <loc>https://burbankroofing.com/hauling.html</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <!-- JUNK-HAULING:END -->
 </urlset>

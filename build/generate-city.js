@@ -126,12 +126,22 @@ function applyRegexTokens(content) {
   // Remove hauling nav links if disabled for this city
   if (city.showHauling === false) {
     result = result.replace(
-      /<li><a href="(?:\.\.\/)?hauling\.html"[^>]*>Hauling<\/a><\/li>\s*/g,
+      /<li><a href="(?:\.\.\/)?hauling\.html"[^>]*>(?:Hauling|Junk Removal|Junk Hauling)<\/a><\/li>\s*/g,
       ''
     );
-    // Also remove the hauling service from JSON-LD schema
+    // Also remove the hauling offer from JSON-LD (with the comma before it; it is the last list item)
     result = result.replace(
-      /\s*\{"@type": "Offer", "itemOffered": \{"@type": "Service", "name": "Dump Trailer Hauling & Junk Removal"\}\},?/g,
+      /,\s*\{"@type": "Offer"[^\n]*"name": "Junk Hauling, Cleanouts & Construction Site Trash Pickup"\}\}/g,
+      ''
+    );
+    // Remove the home-page hauling promo
+    result = result.replace(
+      /\s*<!-- HAULING_PROMO_START -->[\s\S]*?<!-- HAULING_PROMO_END -->\s*/g,
+      '\n\n    '
+    );
+    // Remove the home-page hauling service card
+    result = result.replace(
+      /\s*<!-- HAULING_CARD_START -->[\s\S]*?<!-- HAULING_CARD_END -->/g,
       ''
     );
   }
@@ -186,6 +196,19 @@ function injectCityContent(content) {
       '                </div>',
     ].join('\n');
     content = content.replace('<!-- CITY_FAQ -->', faqHtml);
+  }
+
+  // Junk hauling hub: swap the default (Burbank) local block for this city's own copy
+  if (city.haulingIntro && content.includes('<!-- HAULING_LOCAL_START -->')) {
+    const areas = (city.haulingAreas || []).join(' &bull; ');
+    const block = [
+      '<!-- HAULING_LOCAL_START -->',
+      `<h2 class="section-title">Junk Hauling in ${city.cityName}</h2>`,
+      `<p class="jr-lead">${city.haulingIntro}</p>`,
+      areas ? `<p class="jr-areas"><strong>Also serving:</strong> ${areas}</p>` : '',
+      '<!-- HAULING_LOCAL_END -->',
+    ].filter(Boolean).join('\n                ');
+    content = content.replace(/<!-- HAULING_LOCAL_START -->[\s\S]*?<!-- HAULING_LOCAL_END -->/, () => block);
   }
 
   return content;

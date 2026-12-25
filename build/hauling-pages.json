@@ -1,0 +1,529 @@
+{
+  "offer": {
+    "price": 600,
+    "loadHelp": 200,
+    "total": 800,
+    "trailer": "14 ft long × 8 ft wide with 4 ft sides (about 16 cubic yards)"
+  },
+  "common": {
+    "notHauled": [
+      "Hazardous materials and chemicals",
+      "Wet paint, solvents and fuel",
+      "Asbestos-containing materials",
+      "Medical waste"
+    ],
+    "loadSection": {
+      "h2": "What Counts as a Full Load",
+      "fullTitle": "A full load",
+      "fullText": "Our trailer is {trailer}. A full load fills it to the top of the sides, which is more than five pickup-truck loads. Not sure whether your pile is a full load? Text a photo and we'll tell you before we show up.",
+      "cantTitle": "We can't take",
+      "heavy": "Heavy material such as concrete, soil, brick and tile can reach the trailer's weight limit before it's full. Tell us what you're hauling and we'll confirm your price before we arrive."
+    },
+    "areaGroups": [
+      {
+        "label": "San Fernando Valley",
+        "cities": [
+          ["burbank", "Burbank"],
+          ["north-hollywood", "North Hollywood"],
+          ["studio-city", "Studio City"],
+          ["sherman-oaks", "Sherman Oaks"],
+          ["encino", "Encino"],
+          ["tarzana", "Tarzana"],
+          ["woodland-hills", "Woodland Hills"],
+          ["calabasas", "Calabasas"],
+          ["van-nuys", "Van Nuys"],
+          ["reseda", "Reseda"],
+          ["northridge", "Northridge"],
+          ["granada-hills", "Granada Hills"],
+          ["porter-ranch", "Porter Ranch"],
+          ["chatsworth", "Chatsworth"],
+          ["panorama-city", "Panorama City"],
+          ["sun-valley", "Sun Valley"],
+          ["sylmar", "Sylmar"],
+          ["san-fernando", "San Fernando"]
+        ]
+      },
+      {
+        "label": "Glendale & San Gabriel Valley",
+        "cities": [
+          ["glendale", "Glendale"],
+          ["pasadena", "Pasadena"],
+          ["south-pasadena", "South Pasadena"],
+          ["la-canada-flintridge", "La Cañada Flintridge"],
+          ["san-marino", "San Marino"],
+          ["arcadia", "Arcadia"],
+          ["monrovia", "Monrovia"]
+        ]
+      },
+      {
+        "label": "Westside",
+        "cities": [
+          ["beverly-hills", "Beverly Hills"],
+          ["west-hollywood", "West Hollywood"],
+          ["brentwood", "Brentwood"],
+          ["pacific-palisades", "Pacific Palisades"],
+          ["santa-monica", "Santa Monica"],
+          ["culver-city", "Culver City"],
+          ["mar-vista", "Mar Vista"]
+        ]
+      },
+      {
+        "label": "Santa Clarita Valley",
+        "cities": [["santa-clarita", "Santa Clarita"]]
+      }
+    ]
+  },
+  "sites": {
+    "burbank": {
+      "place": "Burbank",
+      "title": "Junk Hauling & Cleanouts in Burbank | {price} Per Full Load",
+      "description": "Burbank junk hauling, cleanouts and construction site trash pickup. {price} per full load, disposal included. {loadHelp} more and we load. Call {phone}.",
+      "h1": "Junk Hauling, Cleanouts & Construction Site Trash Pickup in Burbank",
+      "subtitle": "{price} per full load, disposal included. {loadHelp} more and we load it for you. Discounts on additional loads.",
+      "promo": "🚛 Junk Hauling: {price} per full load",
+      "trust": ["💵 Flat-rate pricing", "✓ Disposal included", "📲 Text a photo"],
+      "breadcrumb": "Junk Hauling",
+      "serviceDescription": "Flat-rate junk hauling, junk cleanouts and construction site trash pickup in Burbank and the Los Angeles area: {price} per full dump trailer load with disposal included, {total} when we load it for you, and discounts on additional loads.",
+      "areaServed": ["Burbank", "Toluca Lake", "North Hollywood", "Studio City", "Sherman Oaks", "Encino", "Van Nuys", "Glendale", "Pasadena", "Santa Clarita", "Beverly Hills", "Brentwood", "Santa Monica"],
+      "pricingTitle": "Flat-Rate Junk Hauling: One Price Per Full Load",
+      "lead": "Need junk hauled away, a space cleaned out or construction site trash picked up? We bring a 14 ft dump trailer, haul it off and handle disposal for one flat price per full load. Call or text a photo and we'll confirm the price and an arrival window.",
+      "cards": [
+        {
+          "title": "Full Load",
+          "price": "{price}",
+          "sub": "flat rate · disposal included",
+          "featured": true,
+          "bullets": [
+            "Our trailer is {trailer}",
+            "You load it, or have everything ready to load",
+            "We haul it away and handle disposal"
+          ]
+        },
+        {
+          "title": "Full Load, We Load It",
+          "price": "{total}",
+          "sub": "{price} load + {loadHelp} loading",
+          "bullets": [
+            "We do the lifting so you don't have to",
+            "Best for heavy items, stairs and big cleanouts",
+            "Hauling and disposal still included"
+          ]
+        },
+        {
+          "title": "Additional Loads",
+          "price": "Discounted",
+          "text": true,
+          "sub": "multi-load pricing",
+          "bullets": [
+            "Bigger job? Each additional load is discounted",
+            "Call or text for your multi-load price",
+            "Send photos and we'll quote the whole job"
+          ]
+        }
+      ],
+      "note": "A full load fills the trailer to the top of its sides, which is more than five pickup-truck loads. Not sure how many loads you have?",
+      "noteLink": "Text us a photo",
+      "noteAfter": " and we'll tell you.",
+      "sections": [
+        {
+          "id": "junk-hauling",
+          "jump": "Junk Hauling",
+          "serviceName": "Junk Hauling",
+          "serviceDesc": "Flat-rate junk hauling by the full dump trailer load, with disposal included.",
+          "h2": "Junk Hauling in Burbank: One Flat Price Per Full Load",
+          "p": [
+            "Junk hauling, also called junk removal, shouldn't mean a separate quote for every couch and box. Our flat price covers a full 14 ft dump trailer of furniture, appliances, mattresses, yard waste, scrap and general household junk. You pay {price} per full load with disposal included, so there are no per-item fees to haggle over.",
+            "Load it yourself or have it staged in the driveway or garage, and we haul it away. Prefer not to lift anything? For {loadHelp} more we load the trailer for you. Need a second or third trip? Additional loads are discounted."
+          ],
+          "listTitle": "Typical junk hauling jobs",
+          "list": [
+            "Old furniture, couches, mattresses and bed frames",
+            "Washers, dryers, refrigerators and other appliances",
+            "Yard waste, branches and green waste",
+            "Fencing, decking and patio demolition debris",
+            "Garage, shed and storage contents",
+            "Boxes, scrap and broken equipment"
+          ]
+        },
+        {
+          "id": "junk-cleanouts",
+          "jump": "Junk Cleanouts",
+          "serviceName": "Junk Cleanouts",
+          "serviceDesc": "Garage, attic, storage, rental and estate cleanouts hauled by the full trailer load.",
+          "h2": "Junk Cleanouts: Garages, Attics, Estates and Rentals",
+          "p": [
+            "A junk cleanout empties a whole space instead of picking up a few items: a packed garage, an attic or storage room, a rental after a tenant moves out, or a house that has to be cleared before a sale. Send a few photos and we'll tell you how many loads to expect.",
+            "Cleanouts are priced like everything else: {price} per full load with disposal included, or {total} when we do the loading. On big estate and move-out jobs the loading help saves hours, and additional loads are discounted so a second or third trailer costs less."
+          ],
+          "listTitle": "Common cleanouts",
+          "list": [
+            "Garage, attic and storage-room cleanouts",
+            "Estate and probate cleanouts",
+            "Move-out and rental-turnover cleanouts",
+            "Pre-sale and pre-listing cleanouts",
+            "Shed, yard and side-yard cleanups",
+            "Small office and storefront cleanouts"
+          ]
+        },
+        {
+          "id": "construction-site-trash-pickup",
+          "jump": "Construction Site Trash Pickup",
+          "serviceName": "Construction Site Trash Pickup",
+          "serviceDesc": "Construction site trash and debris pickup by the full dump trailer load, with disposal included.",
+          "h2": "Construction Site Trash Pickup in Burbank",
+          "p": [
+            "Debris slows a job site down. Demolition waste, drywall and lumber scrap, packaging and old fixtures pile up between phases, and crews lose time working around them. We pick up construction site trash and haul it away so the next trade can get started, for the same flat price per full load with disposal included.",
+            "Contractors, remodelers, roofers and property owners call us for post-demo cleanups, mid-job debris pickups and final cleanup hauling. Send the address and a photo and we'll confirm the price and timing. Multiple trips? Additional loads are discounted, and for {loadHelp} more we load the trailer for you."
+          ],
+          "listTitle": "Typical construction site pickups",
+          "list": [
+            "Demolition and remodel debris",
+            "Drywall, lumber, flooring and tile scrap",
+            "Roofing tear-off, siding and framing scrap",
+            "Packaging, pallets and general jobsite trash",
+            "Landscaping and hardscape demolition debris",
+            "Post-construction final cleanups"
+          ]
+        }
+      ],
+      "stepsTitle": "How It Works",
+      "steps": [
+        ["Call or text a photo", "Tell us what needs to go and where it is. A photo or two lets us confirm the price fast."],
+        ["We confirm price and timing", "You get the flat price and an arrival window up front, including multi-load pricing if the job needs it."],
+        ["We haul it away", "Load the trailer yourself, or add {loadHelp} and we load it. We take it to the dump and handle disposal."]
+      ],
+      "audienceTitle": "Who We Haul For",
+      "audience": [
+        ["Homeowners", "Garage, attic and whole-house cleanouts before a sale, remodel or move."],
+        ["Realtors & property managers", "Move-out and rental-turnover cleanouts with one call and one flat price."],
+        ["Contractors & remodelers", "Construction site trash pickup so your crew can keep building."],
+        ["Families & estate executors", "Thorough, respectful estate cleanouts when the clock is ticking."]
+      ],
+      "local": {
+        "h2": "Junk Hauling in Burbank",
+        "intro": "We haul junk, run cleanouts and pick up construction site trash across Burbank, from Magnolia Park, Rancho and the Media District to the Burbank Hills and Downtown Burbank, plus nearby neighborhoods across the Valley.",
+        "alsoLabel": "Also serving",
+        "also": ["Toluca Lake", "North Hollywood", "Studio City", "Sherman Oaks", "Encino", "Van Nuys", "Glendale", "Pasadena", "Santa Clarita", "Beverly Hills", "Brentwood", "Santa Monica"]
+      },
+      "faqTitle": "Junk Hauling FAQs: Pricing, Cleanouts and Construction Site Pickup",
+      "faqs": [
+        ["How much does junk hauling cost in Burbank?", "A full load is a flat {price}, with disposal included. If you'd rather we do the loading, it's {loadHelp} more ({total} total). Additional loads are discounted, so call or text with your address and photos and we'll price the whole job up front."],
+        ["Do you discount additional loads?", "Yes. If your job takes more than one trailer, every additional load is discounted. Tell us about the whole job when you call or text and we'll give you the multi-load price before we start."],
+        ["What is a junk cleanout?", "A junk cleanout clears out an entire space, such as a garage, attic, storage room, rental unit or estate, instead of picking up a few items. We haul what you point to by the full trailer load, and for {loadHelp} more we do the loading."],
+        ["What is construction site trash pickup?", "It's hauling away the debris and trash that build up on a job site: demolition waste, drywall and lumber scrap, packaging, old fixtures and general jobsite trash. Contractors, remodelers and property owners call us to clear the site so work can keep moving. The price is the same flat rate per full load."],
+        ["What counts as a full load?", "Our trailer is {trailer}, which is more than five pickup-truck loads. A full load fills it to the top of the sides. Not sure whether your pile is a full load? Text a photo and we'll tell you."],
+        ["Does the price include dump fees?", "Yes. The flat {price} covers hauling and disposal for a full load. Heavy material such as concrete, soil, brick or tile can reach the trailer's weight limit before it's full, so tell us what you're hauling and we'll confirm the price before we arrive."],
+        ["Who loads the trailer?", "The {price} price assumes you or your crew load the trailer or have everything ready to load. For {loadHelp} more ({total} total) we load it for you, so you don't have to lift anything."],
+        ["Do you offer same-day junk hauling in Burbank?", "Availability changes day to day. Call or text {phone} with your address and a photo and we'll tell you the soonest opening, including same-day when the schedule allows."],
+        ["What can't you haul?", "We can't take hazardous materials, wet paint, solvents, fuel, asbestos-containing materials or medical waste. If you're unsure about an item, call or text and ask."],
+        ["How do I book junk hauling in Burbank?", "Call or text {phone} with your address, what needs to go and a photo if you can. We'll confirm the flat price and an arrival window."]
+      ],
+      "cta": {
+        "h2": "Ready to Get It Gone?",
+        "p": "Call or text a photo for a flat-rate answer: {price} per full load, disposal included. {loadHelp} more and we load it. Discounts on additional loads."
+      }
+    },
+    "builders": {
+      "place": "Los Angeles County",
+      "title": "Construction Site Trash Pickup & Junk Hauling LA | {price}/Load",
+      "description": "Construction site trash pickup, junk hauling and cleanouts across LA County. {price} per full load, disposal included. {loadHelp} more and we load. Call {phone}.",
+      "h1": "Construction Site Trash Pickup & Junk Hauling in Los Angeles County",
+      "subtitle": "{price} per full load, disposal included. {loadHelp} more and we load it. Discounts on additional loads.",
+      "promo": "🚛 Site Trash Pickup & Junk Hauling: {price} per load",
+      "trust": ["💵 Flat-rate pricing", "✓ Disposal included", "🛡️ Insured & Bonded"],
+      "breadcrumb": "Junk Hauling",
+      "navLabel": "Junk Hauling",
+      "serviceDescription": "Flat-rate construction site trash pickup, junk hauling and junk cleanouts across Los Angeles County: {price} per full dump trailer load with disposal included, {total} when we load it, and discounts on additional loads.",
+      "pricingTitle": "Flat-Rate Site Trash Pickup and Junk Hauling",
+      "lead": "Debris on site slows every trade behind you. We pick up construction site trash and haul it away by the full load: one flat price, disposal included, no hourly rates. Builders, GCs, remodelers, roofers and property owners call or text a photo and get a price and an arrival window.",
+      "cards": [
+        {
+          "title": "Full Load",
+          "price": "{price}",
+          "sub": "flat rate · disposal included",
+          "featured": true,
+          "bullets": [
+            "Trailer is {trailer}",
+            "Your crew loads, or has the pile ready to load",
+            "We haul it off and handle disposal"
+          ]
+        },
+        {
+          "title": "Full Load, We Load It",
+          "price": "{total}",
+          "sub": "{price} load + {loadHelp} loading",
+          "bullets": [
+            "We load it so your crew stays on task",
+            "Best for demo debris, heavy tear-out and big cleanouts",
+            "Hauling and disposal still included"
+          ]
+        },
+        {
+          "title": "Additional Loads",
+          "price": "Discounted",
+          "text": true,
+          "sub": "multi-load pricing",
+          "bullets": [
+            "Most sites need more than one trailer: each additional load is discounted",
+            "Call or text for the multi-load price",
+            "Send the address and photos and we'll price the whole site"
+          ]
+        }
+      ],
+      "note": "A full load fills the trailer to the top of its sides, which is more than five pickup-truck loads. Not sure how many loads your site will take?",
+      "noteLink": "Text us a photo",
+      "noteAfter": " and we'll tell you.",
+      "areaServed": [],
+      "sections": [
+        {
+          "id": "construction-site-trash-pickup",
+          "jump": "Construction Site Trash Pickup",
+          "serviceName": "Construction Site Trash Pickup",
+          "serviceDesc": "Construction site trash and debris pickup by the full dump trailer load, with disposal included.",
+          "h2": "Construction Site Trash Pickup Across Los Angeles County",
+          "p": [
+            "A clean site is a faster site. Demolition debris, drywall and lumber scrap, packaging, old fixtures and general jobsite trash stack up between phases, and your crew loses time stepping around it. We pick it up and haul it away so the next trade can start. Pricing is one flat rate per full load, disposal included.",
+            "We work with general contractors, remodelers, roofers, developers and property managers. Send us the address and a photo of the pile and we'll confirm the price and an arrival window. If the job needs several trips, additional loads are discounted, and for {loadHelp} more we load the trailer so your crew can keep building."
+          ],
+          "listTitle": "Typical construction site pickups",
+          "list": [
+            "Demolition and remodel debris",
+            "Drywall, framing and lumber scrap",
+            "Flooring, tile and cabinet tear-out",
+            "Roofing tear-off and siding debris",
+            "Packaging, pallets and general jobsite trash",
+            "Final cleanup hauling before turnover"
+          ]
+        },
+        {
+          "id": "junk-hauling",
+          "jump": "Junk Hauling",
+          "serviceName": "Junk Hauling",
+          "serviceDesc": "Flat-rate junk hauling by the full dump trailer load, with disposal included.",
+          "h2": "Junk Hauling for Homes, Rentals and Job Sites",
+          "p": [
+            "Not every pickup is construction. Junk hauling, also called junk removal, covers old furniture, appliances, mattresses, yard waste and storage-room junk, and it all goes the same way: you pay {price} for a full dump trailer, and we haul it away and handle disposal. There are no per-item fees to negotiate.",
+            "Load it yourself or stage it where we can reach it, or add {loadHelp} and we do the loading. If one trailer isn't enough, additional loads are discounted. Just tell us the whole picture when you call."
+          ],
+          "listTitle": "Typical junk hauling jobs",
+          "list": [
+            "Furniture, mattresses and bulky household items",
+            "Appliances and old equipment",
+            "Yard waste, brush and green waste",
+            "Fencing, decking and patio demolition",
+            "Garage, shed and storage contents",
+            "Tenant move-out leftovers"
+          ]
+        },
+        {
+          "id": "junk-cleanouts",
+          "jump": "Junk Cleanouts",
+          "serviceName": "Junk Cleanouts",
+          "serviceDesc": "Garage, attic, storage, rental and estate cleanouts hauled by the full trailer load.",
+          "h2": "Junk Cleanouts: Garages, Estates, Rentals and Properties",
+          "p": [
+            "A cleanout empties an entire space in one visit: a packed garage, an attic, a rental the last tenant left behind, or a whole house being cleared before a remodel or sale. We haul everything you point to, load by load, until the space is empty.",
+            "Builders and property managers like cleanouts because the cost is predictable: {price} per full load, or {total} when we load. Additional loads are discounted, which matters on estate and turnover jobs that take two or three trailers."
+          ],
+          "listTitle": "Common cleanouts",
+          "list": [
+            "Garage, attic and storage-room cleanouts",
+            "Rental and tenant-turnover cleanouts",
+            "Pre-remodel and pre-demo clear-outs",
+            "Estate and move-out cleanouts",
+            "Pre-sale cleanouts for agents and sellers",
+            "Small commercial and storefront cleanouts"
+          ]
+        }
+      ],
+      "loadSection": {
+        "heavy": "Demolition debris, concrete, brick, tile and roofing are heavy and can reach the trailer's weight limit before it's full. Tell us the material and we'll plan the number of loads and confirm the price before we arrive."
+      },
+      "stepsTitle": "How It Works",
+      "steps": [
+        ["Call or text the job details", "Send the address, a photo of what needs to go and any access notes such as gate codes or tight streets."],
+        ["We confirm price and timing", "You get the flat price and an arrival window up front, plus multi-load pricing if the site needs more than one trip."],
+        ["We haul it away", "Your crew loads the trailer, or add {loadHelp} and we load it. We take it to the dump and handle disposal."]
+      ],
+      "audienceTitle": "Who We Work With",
+      "audience": [
+        ["General contractors & builders", "Keep the site clear between trades. Send the address and a photo and we'll pick it up."],
+        ["Remodelers & roofers", "Demo, tear-out and tear-off debris hauled so your crew keeps moving."],
+        ["Property managers & landlords", "Turnover cleanouts and leftover junk, priced per load with one call."],
+        ["Homeowners & realtors", "Garage cleanouts, estate cleanouts and pre-sale clear-outs without the hassle."]
+      ],
+      "local": {
+        "h2": "Where We Haul Across Los Angeles County",
+        "intro": "We pick up and haul across the San Fernando Valley, Glendale and Pasadena, the Westside and Santa Clarita. Choose your city to see our local project page."
+      },
+      "faqTitle": "Construction Site Trash Pickup and Junk Hauling FAQs",
+      "faqs": [
+        ["How much does construction site trash pickup cost?", "A full load is a flat {price}, with hauling and disposal included. If you want us to do the loading, it's {loadHelp} more ({total} total). Additional loads are discounted. Send the job address and photos and we'll price the whole site up front."],
+        ["Do you discount additional loads on a job site?", "Yes. Most sites need more than one trailer, so each additional load is discounted. Tell us the scope when you call or text and we'll quote the multi-load price before we start."],
+        ["What does construction site trash pickup include?", "We pick up and haul away demolition and remodel debris, drywall and lumber scrap, flooring and tile tear-out, packaging, pallets and general jobsite trash. We take it to the dump and handle disposal as part of the flat price."],
+        ["What is a junk cleanout?", "A junk cleanout empties an entire space in one visit: a garage, attic, rental unit, estate, or a house being cleared before a remodel. We haul everything you point to, one full load at a time."],
+        ["What counts as a full load?", "Our trailer is {trailer}, which is more than five pickup-truck loads. A full load fills it to the top of the sides. If you're not sure how many loads your site will take, text a photo and we'll tell you."],
+        ["Does the price include dump fees?", "Yes. The flat {price} covers hauling and disposal for a full load. Concrete, soil, brick, tile and roofing are heavy and can reach the trailer's weight limit before it's full, so tell us the material and we'll confirm the price and number of loads before we arrive."],
+        ["Who loads the trailer on a construction site?", "The {price} price assumes your crew loads the trailer or has the debris staged and ready to load. For {loadHelp} more ({total} total) we load it for you, so your crew stays on the build."],
+        ["How fast can you pick up from a job site?", "Availability changes day to day, so call or text {phone} with the address and a photo and we'll tell you the soonest opening, including same-day when the schedule allows."],
+        ["What can't you haul?", "We can't take hazardous materials, wet paint, solvents, fuel, asbestos-containing materials or medical waste. On demolition jobs, flag anything that might contain asbestos before it's loaded."],
+        ["How do I schedule a pickup?", "Call or text {phone} with the job address, a photo of what needs to go and any access details such as gate codes or tight streets. We'll confirm the flat price and an arrival window."]
+      ],
+      "cta": {
+        "h2": "Need the Site Cleared?",
+        "p": "Call or text a photo for a flat-rate answer: {price} per full load, disposal included. {loadHelp} more and we load it. Discounts on additional loads."
+      }
+    },
+    "palmcrest": {
+      "place": "Los Angeles County",
+      "title": "Junk Hauling & Roof Tear-Off Debris Pickup LA | {price}/Load",
+      "description": "Junk hauling, cleanouts and construction site trash pickup across LA County, roof tear-off debris too. {price} per full load, disposal included. Call {phone}.",
+      "h1": "Junk Hauling & Roof Tear-Off Debris Pickup in Los Angeles County",
+      "subtitle": "{price} per full load, disposal included. {loadHelp} more and we load it. Discounts on additional loads.",
+      "promo": "🚛 Junk Hauling & Debris Pickup: {price} per load",
+      "trust": ["💵 Flat-rate pricing", "✓ Disposal included", "🛡️ CA Lic. #1109337"],
+      "breadcrumb": "Junk Hauling",
+      "navLabel": "Hauling",
+      "serviceDescription": "Flat-rate junk hauling, junk cleanouts, construction site trash pickup and roof tear-off debris hauling across Los Angeles County: {price} per full dump trailer load with disposal included, {total} when we load it, and discounts on additional loads.",
+      "pricingTitle": "Flat-Rate Junk Hauling and Debris Pickup",
+      "lead": "Whether it's a roof tear-off, a job site full of trash or a garage full of junk, a full dump trailer load is one flat price. We haul it off and handle disposal. Call or text a photo and we'll confirm the price and an arrival window.",
+      "cards": [
+        {
+          "title": "Full Load",
+          "price": "{price}",
+          "sub": "flat rate · disposal included",
+          "featured": true,
+          "bullets": [
+            "Trailer is {trailer}",
+            "You load it, or have the debris ready to load",
+            "We haul it off and handle disposal"
+          ]
+        },
+        {
+          "title": "Full Load, We Load It",
+          "price": "{total}",
+          "sub": "{price} load + {loadHelp} loading",
+          "bullets": [
+            "We do the loading so you can stay on the job",
+            "Best for tear-off, heavy debris and big cleanouts",
+            "Hauling and disposal still included"
+          ]
+        },
+        {
+          "title": "Additional Loads",
+          "price": "Discounted",
+          "text": true,
+          "sub": "multi-load pricing",
+          "bullets": [
+            "Big roof or big cleanout? Each additional load is discounted",
+            "Call or text for your multi-load price",
+            "Send photos and we'll price the whole job"
+          ]
+        }
+      ],
+      "note": "A full load fills the trailer to the top of its sides, which is more than five pickup-truck loads. Not sure how many loads you have?",
+      "noteLink": "Text us a photo",
+      "noteAfter": " and we'll tell you.",
+      "areaServed": [],
+      "sections": [
+        {
+          "id": "construction-site-trash-pickup",
+          "jump": "Construction Site Trash Pickup",
+          "serviceName": "Construction Site and Roof Tear-Off Debris Pickup",
+          "serviceDesc": "Construction site trash and roof tear-off debris pickup by the full dump trailer load, with disposal included.",
+          "h2": "Roof Tear-Off and Construction Site Trash Pickup",
+          "p": [
+            "A roofing job leaves a lot behind: old shingles or tile, felt, plywood, flashing and nails, plus the packaging and scrap from the new roof. We pick up construction site trash and roof tear-off debris and haul it away so the job finishes clean. It's one flat price per full load, disposal included.",
+            "Roofing debris is heavy, so weight usually decides how much fits in a load. Tell us the roof size and number of layers and we'll plan the loads and quote the whole job. Additional loads are discounted, and for {loadHelp} more we load the trailer for you."
+          ],
+          "listTitle": "Typical site pickups",
+          "list": [
+            "Roof tear-off: shingles, felt, plywood and flashing",
+            "Demolition and remodel debris",
+            "Drywall, lumber and flooring scrap",
+            "Gutter, fascia and siding removal debris",
+            "Packaging, pallets and general jobsite trash",
+            "Final cleanup before turnover"
+          ]
+        },
+        {
+          "id": "junk-hauling",
+          "jump": "Junk Hauling",
+          "serviceName": "Junk Hauling",
+          "serviceDesc": "Flat-rate junk hauling by the full dump trailer load, with disposal included.",
+          "h2": "Junk Hauling Across Los Angeles County",
+          "p": [
+            "When the project is done or the garage is full, junk hauling, also called junk removal, is the fast way to clear it. Our flat price covers a full dump trailer of furniture, appliances, mattresses, yard waste, scrap and general household junk, hauled away with disposal included.",
+            "Load it yourself or have it ready, or add {loadHelp} and we do the loading. If you have more than one trailer's worth, additional loads are discounted."
+          ],
+          "listTitle": "Typical junk hauling jobs",
+          "list": [
+            "Furniture, mattresses and bulky items",
+            "Appliances and old equipment",
+            "Yard waste, branches and green waste",
+            "Fencing, decking and patio demolition",
+            "Garage, shed and storage contents",
+            "Leftover materials from finished projects"
+          ]
+        },
+        {
+          "id": "junk-cleanouts",
+          "jump": "Junk Cleanouts",
+          "serviceName": "Junk Cleanouts",
+          "serviceDesc": "Garage, attic, storage, rental and estate cleanouts hauled by the full trailer load.",
+          "h2": "Junk Cleanouts for Homes, Rentals and Estates",
+          "p": [
+            "A junk cleanout clears an entire space in one visit: a garage, attic or storage room, a rental after move-out, or a whole house being emptied before a sale or remodel. We haul everything you point to, one full load at a time.",
+            "You pay {price} per full load with disposal included, or {total} when we do the loading. Additional loads are discounted, so large estate and turnover cleanouts don't add up at full price."
+          ],
+          "listTitle": "Common cleanouts",
+          "list": [
+            "Garage, attic and storage-room cleanouts",
+            "Estate and move-out cleanouts",
+            "Rental and tenant-turnover cleanouts",
+            "Pre-listing cleanouts for realtors and sellers",
+            "Shed, yard and side-yard cleanups",
+            "Pre-remodel clear-outs"
+          ]
+        }
+      ],
+      "loadSection": {
+        "heavy": "Roofing debris is heavy, and tile roofs are heavier still. Weight can set the load before the trailer is full, so tell us the roof size and layers and we'll plan the loads and confirm the price before we arrive."
+      },
+      "stepsTitle": "How It Works",
+      "steps": [
+        ["Call or text a photo", "Tell us what needs to go. For roofing jobs, include the roof size and number of layers."],
+        ["We confirm price and timing", "You get the flat price and an arrival window up front, including multi-load pricing for bigger jobs."],
+        ["We haul it away", "Load the trailer yourself, or add {loadHelp} and we load it. We take it to the dump and handle disposal."]
+      ],
+      "audienceTitle": "Who We Haul For",
+      "audience": [
+        ["Roofers & contractors", "Tear-off and construction debris hauled so your crew can keep working."],
+        ["Homeowners", "Garage, attic and whole-house cleanouts before a sale, remodel or move."],
+        ["Property managers & landlords", "Move-out and turnover cleanouts with one call and one flat price."],
+        ["Realtors & estate executors", "Pre-listing and estate cleanouts on your timeline."]
+      ],
+      "local": {
+        "h2": "Where We Haul",
+        "intro": "We haul across the San Fernando Valley, Glendale, Pasadena, the Westside and Santa Clarita. Choose your city to see our local service page."
+      },
+      "faqTitle": "Junk Hauling and Debris Pickup FAQs",
+      "faqs": [
+        ["How much does junk hauling cost in Los Angeles County?", "A full load is a flat {price}, with hauling and disposal included. If you'd rather we load it, add {loadHelp} ({total} total). Additional loads are discounted, so call or text for your multi-load price."],
+        ["Do you haul roof tear-off debris and old shingles?", "Yes. Tear-off is a common load: asphalt shingles, felt underlayment, plywood and flashing. Roofing debris is heavy, so weight usually decides how much fits in a load. Tell us the roof size and number of layers and we'll plan the loads. Tile is heavier still, so call first."],
+        ["What is construction site trash pickup?", "It's hauling away the debris and trash a job site builds up: tear-off and demolition waste, scrap lumber and drywall, packaging and general jobsite trash. Roofers, contractors and property owners call us to clear the site. The price is the same flat rate per full load."],
+        ["Do you discount additional loads?", "Yes. If your job takes more than one trailer, each additional load is discounted. Give us the full scope when you call or text and we'll quote the multi-load price before we start."],
+        ["What is a junk cleanout?", "A junk cleanout clears an entire space, such as a garage, attic, storage room, rental or estate. We haul everything you point to by the full trailer load, and for {loadHelp} more we do the loading."],
+        ["What counts as a full load?", "Our trailer is {trailer}, which is more than five pickup-truck loads. A full load fills it to the top of the sides. If you're not sure how many loads you have, text a photo and we'll tell you."],
+        ["Does the price include dump fees?", "Yes. The flat {price} covers hauling and disposal for a full load. Heavy material such as roofing, concrete, soil, brick or tile can reach the trailer's weight limit before it's full, so tell us what you're hauling and we'll confirm the price before we arrive."],
+        ["Who loads the trailer?", "The {price} price assumes you or your crew load the trailer or have the debris ready to load. For {loadHelp} more ({total} total) we load it for you."],
+        ["What can't you haul?", "We can't take hazardous materials, wet paint, solvents, fuel, asbestos-containing materials or medical waste. On older roofs and demolition jobs, flag anything that might contain asbestos before it's loaded."],
+        ["How do I book a pickup?", "Call or text {phone} with the address, what needs to go and a photo if you can. We'll confirm the flat price and an arrival window, including same-day when the schedule allows."]
+      ],
+      "cta": {
+        "h2": "Ready to Get It Hauled Away?",
+        "p": "Call or text a photo for a flat-rate answer: {price} per full load, disposal included. {loadHelp} more and we load it. Discounts on additional loads."
+      }
+    }
+  }
+}

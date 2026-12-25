@@ -19,5 +19,7 @@
   },
   "formspreeId": "xeezrwvn",
   "gscVerification": "",
-  "showHauling": false
+  "haulingIntro": "We haul junk, run cleanouts and pick up construction site trash across Santa Clarita, from Valencia, Newhall, Saugus and Canyon Country to Stevenson Ranch and Castaic: garage and storage cleanouts, remodel debris, estate cleanouts and yard waste, including brush-clearance cleanup.",
+  "haulingAreas": ["Valencia", "Newhall", "Saugus", "Canyon Country", "Stevenson Ranch", "Castaic"],
+  "showHauling": true
 }

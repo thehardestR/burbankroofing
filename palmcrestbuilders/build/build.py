@@ -58,7 +58,7 @@ def header(prefix=""):
                 <li><a href="{prefix}gallery.html">Gallery</a></li>
                 <li><a href="{prefix}reviews.html">Reviews</a></li>
                 <li><a href="{prefix}faqs.html">FAQs</a></li>
-                <li><a href="{prefix}hauling.html">Hauling</a></li>
+                <li><a href="{prefix}hauling.html">Junk Hauling</a></li>
                 <li><a href="{prefix}roofcheck.html">RoofCheck AI</a></li>
                 <li><a href="{prefix}contact.html" class="btn btn-primary">Get Quote</a></li>
             </ul>
@@ -81,6 +81,7 @@ def footer(prefix=""):
                     <li><a href="{prefix}services/spf-foam-silicone-roof-system.html">SPF Foam Insulation &amp; Silicone Coating</a></li>
                     <li><a href="{prefix}services/commercial-silicone-roof-coating.html">Commercial Silicone Roof Coating</a></li>
                     <li><a href="{prefix}services/commercial-tenant-improvements.html">Commercial Tenant Improvements</a></li>
+                    <li><a href="{prefix}hauling.html">Junk Hauling &amp; Construction Trash Pickup</a></li>
                 </ul></div>
                 <div class="footer-links"><h4>Company</h4><ul>
                     <li><a href="{prefix}about.html">About</a></li>
@@ -88,7 +89,6 @@ def footer(prefix=""):
                     <li><a href="{prefix}gallery.html">Gallery</a></li>
                     <li><a href="{prefix}reviews.html">Reviews</a></li>
                     <li><a href="{prefix}faqs.html">FAQs</a></li>
-                    <li><a href="{prefix}hauling.html">Hauling Estimator</a></li>
                     <li><a href="{prefix}roofcheck.html">RoofCheck AI</a></li>
                     <li><a href="{prefix}contact.html">Contact</a></li>
                 </ul></div>

@@ -19,5 +19,7 @@
   },
   "formspreeId": "xeezrwvn",
   "gscVerification": "",
-  "showHauling": false
+  "haulingIntro": "We haul junk, run cleanouts and pick up construction site trash across Pasadena, from the craftsman bungalows of Bungalow Heaven and the apartments around Old Town to the South Lake District, Hastings Ranch and the San Rafael Hills. Estate cleanouts, pre-sale clear-outs and remodel debris from older homes all fit a flat-rate load.",
+  "haulingAreas": ["Altadena", "San Marino", "Arcadia", "Monrovia", "Sierra Madre", "Temple City", "East Pasadena"],
+  "showHauling": true
 }

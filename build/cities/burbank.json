@@ -19,5 +19,7 @@
   },
   "formspreeId": "xeezrwvn",
   "gscVerification": "kUCdEY-NcKh_8P1p_W25WIDbNY-3UN0LP2v4ovhH5ys",
+  "haulingIntro": "We haul junk, run cleanouts and pick up construction site trash across Burbank, from Magnolia Park, Rancho and the Media District to the Burbank Hills and Downtown Burbank, plus nearby neighborhoods across the Valley.",
+  "haulingAreas": ["Toluca Lake", "North Hollywood", "Studio City", "Sherman Oaks", "Encino", "Van Nuys", "Glendale", "Pasadena"],
   "showHauling": true
 }
