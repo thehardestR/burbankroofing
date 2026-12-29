@@ -1055,6 +1055,42 @@ body.homepage {
     transition: border-color .25s ease, transform .25s ease;
 }
 .homepage .service-card:hover { transform: translateY(-3px); border-color: #b88940; box-shadow: none; }
+.homepage .services .service-card[href="services/spf-foam-silicone-roof-system.html"] {
+    background: linear-gradient(rgba(250, 248, 243, .84), rgba(250, 248, 243, .88)), url('https://roofgutternow.com/wp-content/uploads/2026/10/Spray-Foam-Roofing-Contractor-Applying-SPF-Roof-Coating.webp') center / cover no-repeat;
+}
+.homepage .services .service-card[href="services/commercial-silicone-roof-coating.html"] {
+    background: linear-gradient(rgba(250, 248, 243, .84), rgba(250, 248, 243, .88)), url('https://static.wixstatic.com/media/ed854c_f61a3ca07eae4fe188be12d8f972bbce~mv2.jpg/v1/fill/w_925,h_616,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ed854c_f61a3ca07eae4fe188be12d8f972bbce~mv2.jpg') center / cover no-repeat;
+}
+.homepage .services .service-card[href="services/commercial-tenant-improvements.html"] {
+    background: linear-gradient(rgba(250, 248, 243, .84), rgba(250, 248, 243, .88)), url('https://images.pexels.com/photos/40325299/pexels-photo-40325299.jpeg?auto=compress&cs=tinysrgb&w=900') center / cover no-repeat;
+}
+.homepage .services .service-card[href="services/whole-home-remodeling.html"] {
+    background: linear-gradient(rgba(250, 248, 243, .84), rgba(250, 248, 243, .88)), url('https://irp.cdn-website.com/01155d77/dms3rep/multi/opt/foothills-construction-and-restoration-what-is-included-in-whole-home-remodeling-1920w.png') center / cover no-repeat;
+}
+.homepage .services .service-card[href="services/kitchen-remodeling.html"] {
+    background: linear-gradient(rgba(250, 248, 243, .84), rgba(250, 248, 243, .88)), url('https://www.kitchenaid.com/is/image/content/dam/business-unit/kitchenaid/en-us/marketing-content/site-assets/page-content/pinch-of-help/ideas-for-kitchen-remodel/opti/Ideas-for-Kitchen-Remodel-Opti8.jpg?fmt=png-alpha&qlt=85,0&resMode=sharp2&op_usm=1.75,0.3,2,0&scl=1&constrain=fit,1') center / cover no-repeat;
+}
+.homepage .services .service-card[href="services/bathroom-remodeling.html"] {
+    background: linear-gradient(rgba(250, 248, 243, .84), rgba(250, 248, 243, .88)), url('https://comestayawhile.com/wp-content/uploads/2025/09/IMG_1492_jpg-2-scaled.jpg') center / cover no-repeat;
+}
+.homepage .services .service-card[href="services/room-additions.html"] {
+    background: linear-gradient(rgba(250, 248, 243, .84), rgba(250, 248, 243, .88)), url('https://images.pexels.com/photos/39367475/pexels-photo-39367475.jpeg?auto=compress&cs=tinysrgb&w=900') center / cover no-repeat;
+}
+.homepage .services .service-card[href="services/adus.html"] {
+    background: linear-gradient(rgba(250, 248, 243, .84), rgba(250, 248, 243, .88)), url('https://www.housingsolutionslab.org/wp-content/uploads/2026/07/Accessory-dwelling-unit.jpg') center / cover no-repeat;
+}
+.homepage .services .service-card[href="services/garage-conversions.html"] {
+    background: linear-gradient(rgba(250, 248, 243, .84), rgba(250, 248, 243, .88)), url('https://convertmygarage.uk/wp-content/uploads/2024/11/IMG_3319-2.png') center / cover no-repeat;
+}
+.homepage .services .service-card--shingle {
+    background: linear-gradient(rgba(250, 248, 243, .84), rgba(250, 248, 243, .88)), url('../images/gallery/IMG_3016.jpg') center / cover no-repeat;
+}
+.homepage .services .service-card--tile-roof {
+    background: linear-gradient(rgba(250, 248, 243, .84), rgba(250, 248, 243, .88)), url('../images/gallery/06c18387-149a-4a4a-9698-04d3a35fad99.jpeg') center / cover no-repeat;
+}
+.homepage .services .service-card--flat-roof {
+    background: linear-gradient(rgba(250, 248, 243, .84), rgba(250, 248, 243, .88)), url('../images/gallery/IMG_1727.jpeg') center / cover no-repeat;
+}
 .homepage .service-icon { display: block; margin-bottom: 32px; color: #8d672e; font-size: 11px; font-weight: 700; letter-spacing: .18em; line-height: 1; }
 .homepage .service-card h3 { margin-bottom: 12px; color: #14171c; font-size: 17px; line-height: 1.4; }
 .homepage .service-card p { color: #55514a; font-size: 14px; line-height: 1.75; }
